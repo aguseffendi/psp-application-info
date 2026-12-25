@@ -1,6 +1,6 @@
 PSP Application Information website
 
-1. Replace [REPLACE WITH DEVELOPER CONTACT EMAIL] in index.html and privacy-policy.html and terms-of-service.html with the email address for this new developer account.
+1. Replace [aguseffendi.jg@gmail.com] in index.html and privacy-policy.html and terms-of-service.html with the email address for this new developer account.
 2. Review the privacy and terms text so it matches the actual way your PSP instance stores data, credentials, logs, and media.
 3. Create a public GitHub repository named: psp-application-info
 4. Upload all three HTML files to the repository root.
